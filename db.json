@@ -1,0 +1,112 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 1,
+        "username": "john_doe",
+        "profilePic": "https://i.pravatar.cc/150?img=1"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+      ],
+      "caption": "Beach vibes 🌊",
+      "location": "Goa, India",
+      "likes": 342,
+      "commentsCount": 24,
+      "isLiked": false,
+      "isSaved": false,
+      "createdAt": "2026-04-16T10:30:00Z"
+    },
+
+    {
+      "id": 2,
+      "user": {
+        "id": 2,
+        "username": "sophia",
+        "profilePic": "https://i.pravatar.cc/150?img=5"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+      ],
+      "caption": "Sunset moments ❤️",
+      "location": "Pondicherry",
+      "likes": 510,
+      "commentsCount": 61,
+      "isLiked": true,
+      "isSaved": false,
+      "createdAt": "2026-04-15T18:10:00Z"
+    },
+
+    {
+      "id": 3,
+      "user": {
+        "id": 3,
+        "username": "alex",
+        "profilePic": "https://i.pravatar.cc/150?img=8"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+      ],
+      "caption": "No pain no gain 💪",
+      "location": "Bangalore",
+      "likes": 980,
+      "commentsCount": 120,
+      "isLiked": false,
+      "isSaved": true,
+      "createdAt": "2026-04-14T07:45:00Z"
+    },
+
+    {
+      "id": 4,
+      "user": {
+        "id": 4,
+        "username": "emma",
+        "profilePic": "https://i.pravatar.cc/150?img=9"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+        "https://images.unsplash.com/photo-1504674900247-ec6c3c1f1b3c"
+      ],
+      "caption": "Food = Happiness 🍕",
+      "location": "Chennai",
+      "likes": 760,
+      "commentsCount": 48,
+      "isLiked": false,
+      "isSaved": false,
+      "createdAt": "2026-04-13T13:00:00Z"
+    },
+
+    {
+      "id": 5,
+      "user": {
+        "id": 5,
+        "username": "david",
+        "profilePic": "https://i.pravatar.cc/150?img=12"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1519681393784-d120267933ba"
+      ],
+      "caption": "Mountain therapy 🏔️",
+      "location": "Manali",
+      "likes": 1200,
+      "commentsCount": 203,
+      "isLiked": true,
+      "isSaved": true,
+      "createdAt": "2026-04-12T06:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "john_doe",
+    "profilePic": "https://i.pravatar.cc/150?img=1"
+  },
+  "suggestions": [
+    { "id": 1, "username": "john_doe", "profilePic": "https://i.pravatar.cc/150?img=1" },
+    { "id": 2, "username": "sophia", "profilePic": "https://i.pravatar.cc/150?img=5" },
+    { "id": 3, "username": "alex", "profilePic": "https://i.pravatar.cc/150?img=8" },
+    { "id": 4, "username": "emma", "profilePic": "https://i.pravatar.cc/150?img=9" },
+    { "id": 5, "username": "david", "profilePic": "https://i.pravatar.cc/150?img=12" }
+  ]
+}
